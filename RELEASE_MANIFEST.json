@@ -1,0 +1,11 @@
+{
+  "tag": "v1.0",
+  "assets": [
+    {
+      "file": "prune_l1_30_pruned_full.pt",
+      "run": "prune_l1_30",
+      "sha256": "6bbe49784436585f588f4bac24a4a0010036f6b388fba30ee39327cdb3a075d9",
+      "bytes": 44646050
+    }
+  ]
+}
