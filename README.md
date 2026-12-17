@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) Phase 2 series of the Statera Worki
 
 | item | function (Taxonomy v0.8) | learning paradigm | evidence_level | S verdict (seed 777) | value |
 |---|---|---|---|---|---|
-| StructuredPruning | M01 perception.detection | supervised (fine-tune) | adapted | pass | 0.713 mean over 3 seeds (range 0.699 - 0.735) |
+| StructuredPruning | M01 perception.detection | supervised (fine-tune) | adapted | pass | 0.713 mean over 4 seeds (range 0.699 - 0.735) |
 
 ## Method
 
@@ -23,6 +23,7 @@ Paper: Li et al., Pruning Filters for Efficient ConvNets, ICLR 2017 (arXiv:1608.
 | prune_l1_30 | 777 | pass | mAP50_FL36_36cls | 0.735 | 0.896 -> 0.701 | 0.27 | map50_base=0.578, map50_pruned_no_ft=0.044, params_after=11131705, sec_per_epoch=94.100, peak_vram_gb=0.830 |
 | prune_l1_30_s778 | 778 | pass | mAP50_FL36_36cls | 0.707 | 0.884 -> 0.713 | 0.26 | map50_base=0.607, map50_pruned_no_ft=0.027, params_after=11131705, sec_per_epoch=91.100, peak_vram_gb=0.830 |
 | prune_l1_30_s779 | 779 | pass | mAP50_FL36_36cls | 0.699 | 0.912 -> 0.726 | 0.28 | map50_base=0.587, map50_pruned_no_ft=0.027, params_after=11131705, sec_per_epoch=97.700, peak_vram_gb=0.830 |
+| prune_l1_30_s780 | 780 | pass | mAP50_FL36_36cls | 0.710 | 0.907 -> 0.707 | 0.28 | map50_base=0.591, map50_pruned_no_ft=0.003, params_after=11131705, sec_per_epoch=98.400, peak_vram_gb=0.830 |
 
 Reference - fp32 reference:
 
